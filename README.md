@@ -1,11 +1,19 @@
-> **CultureReset fork of [earthtojake/text-to-cad](https://github.com/earthtojake/text-to-cad).** Design physical products with AI.
->
-> - **Why it is here:** Saved as a reference while building NODE's agents, memory and tools.
-> - **Does anything run from it:** No.
-> - **Changes:** The default branch has no CultureReset commits; it is upstream as of the last sync.
-> - **License:** MIT, from upstream. For updates and issues, use [upstream](https://github.com/earthtojake/text-to-cad).
->
-> The upstream README follows unchanged.
+## About this copy (CultureReset)
+
+This is CultureReset's fork of **[earthtojake/text-to-cad](https://github.com/earthtojake/text-to-cad)** (default branch `main`). Upstream describes itself as: Design physical products with AI.
+
+- **Why it is here:** Saved as a reference while building NODE's agents, memory and tools.
+- **Does anything run from it:** No.
+- **Sync state:** This copy branched from upstream commit `2457312` (2026-10-11). Upstream `main` now has 113 commits that are not here, and this copy has 1 commit(s) that upstream does not have (checked 2026-12-07).
+- **License:** MIT, from upstream. For updates and issues, use [upstream](https://github.com/earthtojake/text-to-cad).
+
+### Changes made in this fork
+
+| Commit | Date | What it does |
+|---|---|---|
+| `ee0a5d6` | 2026-11-11 | Added a short CultureReset note to the top of this README. This section replaces it. No code, config or other file was changed. |
+
+The upstream README follows unchanged.
 
 ---
 
